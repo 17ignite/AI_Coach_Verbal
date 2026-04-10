@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+#llama-cpp-python <-- 千万别取消注释！请手动安装本地的 4060 Ti 专属 whl 文件！
+chromadb
+sentence-transformers
+sqlalchemy
+regex
+pdfplumber
